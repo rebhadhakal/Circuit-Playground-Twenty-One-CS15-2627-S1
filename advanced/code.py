@@ -1,5 +1,4 @@
 from adafruit_circuitplayground.express import cpx
-
 # Setup code goes here
 # - Import libraries
 # - Set NeoPixel brightness
